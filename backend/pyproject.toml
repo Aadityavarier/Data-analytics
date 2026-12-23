@@ -1,0 +1,9 @@
+[project]
+name = "gst-invoice-verifier-backend"
+version = "0.1.0"
+description = "FastAPI backend for GST purchase invoice intake and verification"
+requires-python = ">=3.11"
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]
